@@ -103,4 +103,14 @@ Okay, so you know how to define the keys, but what are the values?
 
 Simply put, the values are... whatever you want. They're the name of the material use for the block. You can use the names defined in `acoustics.json` or add your own with a custom `acoustics.json`.
 
-You can look at the `blockmap.json` linked above to see what values there are available, or continue on to the `acoustics.json` for a complete list and explanation of what all these values are and what they do.
+There also to special values that you can use `NOT_EMITTER` and `UNASSIGNED`.
+
+`NOT_EMITTER` is for when you want to acknowledge a block and specifically _don't_ want it to produce any sounds. This is for technicaly blocks, and things like `minecraft:air` that you technically can't walk on.
+
+When the block map finds a value of `NOT_EMITTER` Presence Footsteps will typically stop trying to find a sound for that block. Compare this to `UNASSIGNED` which literally means "there is no mapping" in which case PF will continue to try to find one, and if it doesn't the default minecraft sounds will play.
+
+`UNASSIGNED` replaces the old system of adding entries and keeping them commented out in the blockmap, since you (kind of) can't have comments in a json file. Entries with a value of `UNASSIGNED` *will not* appear in the blockmap, at all. They're completely ignored which means those values are free to be overwritten by other resourcepacks.
+
+Any blocks that are not in the blockmap will also produce a result of `UNASSIGNED` when generating debug reports.
+
+You can look at the `blockmap.json` linked above to see what other values there are available, or continue on to the `acoustics.json` for a complete list and explanation of what all these values are and what they do.
