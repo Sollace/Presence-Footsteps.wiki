@@ -8,7 +8,7 @@ A typical resourcepack looks something like this:
 
 <table>
 <tr><td>Acoustics</td><td>assets/presencefootsteps/config/acoustics.json</td></tr>
-<tr><td>Block Map</td><td>assets/presencefootsteps/config/blockmap.json</td></tr>
+<tr><td>Block Map</td><td><a href="https://github.com/Sollace/Presence-Footsteps/wiki/Resourcepacks:-Blockmap.json">assets/presencefootsteps/config/blockmap.json</a></td></tr>
 <tr><td>Golem/Entity Map</td><td>assets/presencefootsteps/config/golemmap.json</td></tr>
 <tr><td>Sound Map</td><td>assets/presencefootsteps/config/primitives.json</td></tr>
 <tr><td>Config Values</td><td>assets/presencefootsteps/config/variator.json</td></tr>
