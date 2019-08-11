@@ -38,11 +38,13 @@ The block name and the primitive have to be separated by a dot (`.`) and primiti
 There are so far, only a small number of primitives supported by PresenceFooteps. This table will be updated over time as new ones are added.
 
 <table>
-<th><td>primitive</td><td>Usage</td><td>Description</td></th>
+<thead><td><b>Primitive</b></td><td><b>Usage</b></td><td><b>Description</b></td></thead>
+<tbody>
 <tr><td>bigger</td><td>Fences and Walls</td><td>Intended for blocks that are 1.5 meters tall. Normally these blocks wouldn't produce a sound, as the player isn't technically *on* these blocks, but the `bigger` primitive type extends the condition for them to work.</td></tr>
 <tr><td>carpet</td><td>Carpets, Pressure Plates</td><td>Blocks with this primitive will play their walking sound when the player is inside the block, as well as sounds of the block beneath them.</td></tr>
 <tr><td>messy</td><td>Tall grass and Flowers</td><td>Messy sounds are played alongside the normal ones when the player lands or jumps on this block</td></tr>
 <tr><td>foliage</td><td>Tall grass and Flowers</td><td>Simillar to messy, however this will cause the sounds to be played when the player brushes up against of passes through these blocks.</td></tr>
+</tbody>
 </table>
 
 ## Matching Tags
@@ -93,7 +95,7 @@ Into something more reasonable, like this:
 "#minecraft:stained_glasses": "glass",
 ```
 
-Note to Mojang: Pleeeeeeeeaaaaase add a `#minecraft:stained_glasses` tag, I would love you life. :heart:
+Note to Mojang: Pleeeeeeeeaaaaase add a `#minecraft:stained_glasses` tag, I would love you for life. :heart:
 
 ## Value Syntax
 
