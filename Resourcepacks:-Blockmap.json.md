@@ -10,7 +10,7 @@ A new resourcepack will place the `blockmap.json` at `/assets/presencefootsteps/
 
 Blocks can be matched according to a number of criteria. The simplest form is just by their name:
 
-```minecraft:stone": "stone"```
+```"minecraft:stone": "stone"```
 
 However, though this works for simple, solid blocks, sometimes you might need more a more fine-grained control, especially in situations where you have a lot of blocks that map in the same way, need to differentiate between different blockstate values, or want the block to behave like carpets, ferns, or fences.
 
@@ -27,15 +27,15 @@ Individual blockstates can be matched by appending their `keys=value` onto the e
 
 In this example the piston's head is set to produce wood sounds in all cases except when it is *A)* a sticky piston's head, and *B)* is facing up. In the case that both A and B match, it will produce a sticky wooden sound instead, as the player would be walking on the slime balls.
 
-### Matching Primitives
+### Matching Substrates
 
-To allow for different behaviours, you can also append a `primitive` - in this case a special class name that Presence Foosteps recognises - onto the end of the key.
+To allow for different behaviours, you can also append a `substrate` - in this case a special class name that Presence Footsteps recognises - onto the end of the key.
 
-The block name and the primitive have to be separated by a dot (`.`) and primitives appear _after_ any blockstate values.
+The block name and the substrate have to be separated by a dot (`.`) and substrates appear _after_ any blockstate values.
 
 ```"minecraft:oak_fence_gate.bigger": "bluntwood"```
 
-There are so far, only a small number of primitives supported by PresenceFooteps. This table will be updated over time as new ones are added.
+There are so far, only a small number of primitives supported by Presence Footeps. This table will be updated over time as new ones are added.
 
 <table>
 <thead><td><b>Primitive</b></td><td><b>Usage</b></td><td><b>Description</b></td></thead>
@@ -43,7 +43,8 @@ There are so far, only a small number of primitives supported by PresenceFooteps
 <tr><td>bigger</td><td>Fences and Walls</td><td>Intended for blocks that are 1.5 meters tall. Normally these blocks wouldn't produce a sound, as the player isn't technically *on* these blocks, but the `bigger` primitive type extends the condition for them to work.</td></tr>
 <tr><td>carpet</td><td>Carpets, Pressure Plates</td><td>Blocks with this primitive will play their walking sound when the player is inside the block, as well as sounds of the block beneath them.</td></tr>
 <tr><td>messy</td><td>Tall grass and Flowers</td><td>Messy sounds are played alongside the normal ones when the player lands or jumps on this block</td></tr>
-<tr><td>foliage</td><td>Tall grass and Flowers</td><td>Simillar to messy, however this will cause the sounds to be played when the player brushes up against of passes through these blocks.</td></tr>
+<tr><td>foliage</td><td>Tall grass and Flowers</td><td>Similar to messy, however this will cause the sounds to be played when the player brushes up against of passes through these blocks.</td></tr>
+<tr><td>wet</td><td>Rained upon and waterlogged</td><td>Wet sounds are played alongside the normal ones when the players is walking a block that is exposed to rain, or is waterlogged.</td></tr>
 </tbody>
 </table>
 
@@ -54,39 +55,39 @@ Of course, as of 1.13/14 Minecraft has a gotten a lot more blocks. It's unreason
 Simply append a `#` to the beginning to indicate that the key you're specifying is a tag and not a block. Any blocks that are part of that tag will then be matched, thus turning something like this:
 
 ```
-	"minecraft:white_stained_glass": "glass",
-	"minecraft:orange_stained_glass": "glass",
-	"minecraft:magenta_stained_glass": "glass",
-	"minecraft:light_blue_stained_glass": "glass",
-	"minecraft:yellow_stained_glass": "glass",
-	"minecraft:lime_stained_glass": "glass",
-	"minecraft:pink_stained_glass": "glass",
-	"minecraft:gray_stained_glass": "glass",
-	"minecraft:light_gray_stained_glass": "glass",
-	"minecraft:cyan_stained_glass": "glass",
-	"minecraft:purple_stained_glass": "glass",
-	"minecraft:blue_stained_glass": "glass",
-	"minecraft:brown_stained_glass": "glass",
-	"minecraft:green_stained_glass": "glass",
-	"minecraft:red_stained_glass": "glass",
-	"minecraft:black_stained_glass": "glass",
+"minecraft:white_stained_glass": "glass",
+"minecraft:orange_stained_glass": "glass",
+"minecraft:magenta_stained_glass": "glass",
+"minecraft:light_blue_stained_glass": "glass",
+"minecraft:yellow_stained_glass": "glass",
+"minecraft:lime_stained_glass": "glass",
+"minecraft:pink_stained_glass": "glass",
+"minecraft:gray_stained_glass": "glass",
+"minecraft:light_gray_stained_glass": "glass",
+"minecraft:cyan_stained_glass": "glass",
+"minecraft:purple_stained_glass": "glass",
+"minecraft:blue_stained_glass": "glass",
+"minecraft:brown_stained_glass": "glass",
+"minecraft:green_stained_glass": "glass",
+"minecraft:red_stained_glass": "glass",
+"minecraft:black_stained_glass": "glass",
 
-	"minecraft:white_stained_glass_pane": "glass",
-	"minecraft:orange_stained_glass_pane": "glass",
-	"minecraft:magenta_stained_glass_pane": "glass",
-	"minecraft:light_blue_stained_glass_pane": "glass",
-	"minecraft:yellow_stained_glass_pane": "glass",
-	"minecraft:lime_stained_glass_pane": "glass",
-	"minecraft:pink_stained_glass_pane": "glass",
-	"minecraft:gray_stained_glass_pane": "glass",
-	"minecraft:light_gray_stained_glass_pane": "glass",
-	"minecraft:cyan_stained_glass_pane": "glass",
-	"minecraft:purple_stained_glass_pane": "glass",
-	"minecraft:blue_stained_glass_pane": "glass",
-	"minecraft:brown_stained_glass_pane": "glass",
-	"minecraft:green_stained_glass_pane": "glass",
-	"minecraft:red_stained_glass_pane": "glass",
-	"minecraft:black_stained_glass_pane": "glass",
+"minecraft:white_stained_glass_pane": "glass",
+"minecraft:orange_stained_glass_pane": "glass",
+"minecraft:magenta_stained_glass_pane": "glass",
+"minecraft:light_blue_stained_glass_pane": "glass",
+"minecraft:yellow_stained_glass_pane": "glass",
+"minecraft:lime_stained_glass_pane": "glass",
+"minecraft:pink_stained_glass_pane": "glass",
+"minecraft:gray_stained_glass_pane": "glass",
+"minecraft:light_gray_stained_glass_pane": "glass",
+"minecraft:cyan_stained_glass_pane": "glass",
+"minecraft:purple_stained_glass_pane": "glass",
+"minecraft:blue_stained_glass_pane": "glass",
+"minecraft:brown_stained_glass_pane": "glass",
+"minecraft:green_stained_glass_pane": "glass",
+"minecraft:red_stained_glass_pane": "glass",
+"minecraft:black_stained_glass_pane": "glass",
 ```
 
 Into something more reasonable, like this:
