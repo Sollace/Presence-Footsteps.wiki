@@ -21,9 +21,9 @@ At the time of writing Presence Footsteps contains three different stances (list
 <table>
 <thead><tr><td>Stance</td><td>Description</td></tr></thead>
 <tbody>
-<tr><td>`none`</td><td>No legs. Presence Footsteps will not process footsteps for entities with this kind of stance.</td></tr>
-<tr><td>`bipedal`</td><td>Two legs. This is what the player will normally hear for themselves.</td></tr>
-<tr><td>`quadrupedal`</td><td>Four legs. This is used when Mine Little Pony is installed, and will produce a "qwop" noise when running.</td></tr>
-<tr><td>`flying`</td><td>Four legs with wings. This is similar to `quadrupedal` but with the addition of wing flapping when flying.</td></tr>
+<tr><td>none</td><td>No legs. Presence Footsteps will not process footsteps for entities with this kind of stance.</td></tr>
+<tr><td>bipedal</td><td>Two legs. This is what the player will normally hear for themselves.</td></tr>
+<tr><td>quadrupedal</td><td>Four legs. This is used when Mine Little Pony is installed, and will produce a "qwop" noise when running.</td></tr>
+<tr><td>flying</td><td>Four legs with wings. This is similar to `quadrupedal` but with the addition of wing flapping when flying.</td></tr>
 <tbody>
 </table>
