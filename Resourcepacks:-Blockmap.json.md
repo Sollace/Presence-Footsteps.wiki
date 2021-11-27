@@ -44,7 +44,7 @@ There are so far, only a small number of primitives supported by Presence Footep
 <tr><td>carpet</td><td>Carpets, Pressure Plates</td><td>Blocks with this primitive will play their walking sound when the player is inside the block, as well as sounds of the block beneath them.</td></tr>
 <tr><td>messy</td><td>Tall grass and Flowers</td><td>Messy sounds are played alongside the normal ones when the player lands or jumps on this block</td></tr>
 <tr><td>foliage</td><td>Tall grass and Flowers</td><td>Similar to messy, however this will cause the sounds to be played when the player brushes up against of passes through these blocks.</td></tr>
-<tr><td>wet</td><td>Rained upon and waterlogged</td><td>Wet sounds are played alongside the normal ones when the players is walking a block that is exposed to rain, or is waterlogged.</td></tr>
+<tr><td>wet</td><td>Rained upon and waterlogged</td><td>Wet sounds are played alongside the normal ones when the players is on walking a block that is exposed to rain, is waterlogged, or otherwise submerged in water.</td></tr>
 </tbody>
 </table>
 
